@@ -1,5 +1,17 @@
 # Colmena
 
+**English** · [Español](#español)
+
+Orca plugin that shows a multi-agent setup as a live graph: **me → orchestrator bot → project bots → workers**, plus automations, with one column per machine. Each card shows status, machine, model or agent type, task and elapsed time; click a card to jump to its terminal or workspace. *Latest flows* lists the last 20 messages between agents.
+
+- Records each agent launch (agent type, explicit model, machine) through Orca's `agent.launch.before` hook, never the command, environment or prompt.
+- Keyboard-first, follows Orca's light/dark theme, respects reduced motion and pauses while hidden.
+- Requires Orca 1.4.248 or later.
+
+License: MIT.
+
+## Español
+
 Plugin de Orca que reúne la cola **Needs you** de Bob, los bots, los workers y las automatizaciones.
 
 ## Pestaña de Colmena
